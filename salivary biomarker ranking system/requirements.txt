@@ -1,0 +1,10 @@
+faiss-cpu
+sentence-transformers
+transformers
+torch
+numpy
+pandas
+pypdf
+google-genai
+scikit-learn
+matplotlib
