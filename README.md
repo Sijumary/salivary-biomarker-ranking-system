@@ -2,7 +2,8 @@
 
 > AI-powered literature mining and semantic retrieval system for identifying and ranking salivary biomarkers associated with pancreatic cancer.
 
-![Project Thumbnail](images/thumbnail.png)
+<img width="1536" height="1024" alt="ChatGPT Image Jun 28, 2026, 04_17_50 PM" src="https://github.com/user-attachments/assets/b3642263-9329-4ed8-8230-77bffbc89430" />
+
 
 ---
 
